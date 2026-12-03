@@ -4,7 +4,28 @@
 
 RRC Polytech · Winnipeg, Manitoba, Canada
 
-I am developing practical skills in cybersecurity, secure infrastructure, security monitoring and incident response through authorized labs, academic projects and independent learning. My goal is to build a career in security engineering, with a growing focus on cloud security, identity and automation.
+## About Me
+
+I am a Cybersecurity student at RRC Polytech in Winnipeg, Manitoba, with a strong interest in security engineering, cloud security and enterprise infrastructure protection.
+
+Through hands-on labs and academic projects, I have developed practical experience in security monitoring, vulnerability assessment, firewall configuration, network segmentation, digital forensics, incident response and cybersecurity risk management.
+
+My technical experience includes Wazuh, Suricata, Sysmon, FortiGate, Nessus, Wireshark, Nmap, Windows, Linux and VMware Workstation.
+
+I am currently expanding my knowledge of Active Directory, Microsoft Azure, Python, PowerShell, security automation and detection engineering.
+
+My long-term goal is to design, implement and maintain secure enterprise infrastructure while continuously developing my technical expertise.
+
+### Career Interests
+
+- Cybersecurity Engineering
+- Cloud Security Engineering
+- Network and Infrastructure Security
+- Identity and Access Management
+- Security Automation
+- Digital Forensics and Incident Response
+
+I value continuous learning, practical problem-solving, clear technical documentation and evidence-based security decisions.
 
 ## Featured projects
 
