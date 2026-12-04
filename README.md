@@ -66,3 +66,26 @@ I value clear documentation, evidence-based security decisions, least privilege 
 **Career interests:** Cybersecurity engineering, cloud security, infrastructure security and security operations. Open to relevant work placement and early-career opportunities.
 
 [Explore the full portfolio](https://github.com/Brandon-Tran-Cyber/Cybersecurity-homelab)
+
+## Education and applied learning
+
+RRC Polytech cybersecurity program | Winter 2026 onward. My academic work combines networking for information security, security foundations, IT service management and business capability analysis. I approach technical work by identifying requirements, implementing or assessing controls, validating outcomes and documenting limitations.
+
+## Selected technical accomplishments
+
+| Area | Documented work | What it demonstrates |
+|---|---|---|
+| Security operations | Two active Wazuh agents, Sysmon and Suricata ingestion, Windows file creation/modification/deletion alerts | Telemetry integration and troubleshooting |
+| Network defense | FortiGate IPS review: three critical dropped events and two medium detected events | Distinguishing enforcement from detection |
+| Vulnerability assessment | Nessus LAN/DMZ/wireless assessment; authentication failed, limiting coverage | Risk interpretation rather than relying on severity counts alone |
+| Incident investigation | Correlated 47 failed logons, successful authentication, share access, suspicious batch activity and log clearing | Evidence-based reconstruction |
+| Security governance | Weighted baseline score 7/77, ten failed checks | Prioritization of technical controls |
+| Identity architecture | Collaborative Entra ID proposal for 5,000 workforce users | Phased change, cost boundaries and rollback planning |
+
+## How I approach engineering
+
+I start with the business or security requirement, establish a baseline, identify dependencies, document the proposed control, and define how to validate it. When troubleshooting, I separate network connectivity, service health, configuration syntax and application behavior instead of changing multiple variables at once. I distinguish what evidence proves from what remains a hypothesis.
+
+## Career development
+
+My near-term goal is to contribute to a security or infrastructure team through work placement and early-career opportunities. Longer term I want to develop expertise in secure enterprise and cloud architecture, identity, automation and detection engineering. My current portfolio contains academic experience rather than claimed production employment or earned certifications.
